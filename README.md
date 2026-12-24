@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="../../releases/latest"><strong>Download OmniVolt.dmg</strong></a> ·
   <a href="#what-it-looks-like">What it looks like</a> ·
   <a href="#features">Features</a> ·
   <a href="#status">Status</a> ·
@@ -29,6 +30,10 @@ OmniVolt shows the battery level of every device you use in the macOS menu bar: 
 Devices are grouped by category. The menu bar item can be a ring, a line, a battery with the percentage inside, the device icon or only the percentage, and it turns red when low and green while charging. Hold ⌘ and drag it to rearrange it with the other items.
 
 OmniVolt has no Dock icon. Open it again from Spotlight, Launchpad or the Finder to reach its settings.
+
+## Install
+
+You need macOS 26 or later. Download `OmniVolt.dmg` from the [latest release](../../releases/latest), open it and drag OmniVolt to Applications. It is signed with a Developer ID and notarized by Apple.
 
 ## Features
 
